@@ -46,3 +46,23 @@ document.addEventListener('DOMContentLoaded', function() {
         }
     });
 });
+
+
+
+var menu = document.querySelector('.menu');
+menu.addEventListener('click', function() {
+    const navbar1 = document.querySelector('.navbar2');
+    const navbar2 = document.querySelector('.navbar1');
+    navbar1.classList.toggle('active');
+    navbar2.classList.toggle('active');
+});
+
+
+var portrait = document.querySelector('.portrait');
+portrait.addEventListener('click', function() {
+    const body = document.body;
+    body.classList.toggle('active');
+});
+
+
+
